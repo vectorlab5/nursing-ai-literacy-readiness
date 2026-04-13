@@ -39,3 +39,6 @@ While the manuscript originally cites R for its primary analysis, this reproduct
 
 ## License
 MIT License.
+
+
+*Codebase verified for IJMI submission.*
