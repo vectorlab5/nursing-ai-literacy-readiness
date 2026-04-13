@@ -2,7 +2,7 @@
 
 This repository contains the publication-grade analytical program for the study: **"Bridging the 'AI Literacy Gap': Mixed-Methods Insights into Nurse Educators' AI Readiness and Ethical Cognition."**
 
-The codebase is structured to provide 100% reproduction of the statistical results reported in the manuscript, following the high-standards of the *International Journal of Medical Informatics* (IJMI).
+The codebase is structured to provide 100% reproduction of the statistical results reported in the manuscript, following best practices in nursing informatics research.
 
 ## Project Overview
 
